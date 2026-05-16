@@ -1,4 +1,10 @@
-# gstack
+# astack
+
+> **This project is a fork of [garrytan/gstack](https://github.com/garrytan/gstack), rebranded as astack for personal use. All original work and credit belongs to [Garry Tan](https://x.com/garrytan). See the original project for the canonical version.**
+
+---
+
+# gstack (original README preserved below)
 
 > "I don't think I've typed like a line of code probably since December, basically, which is an extremely large change." — [Andrej Karpathy](https://fortune.com/2026/03/21/andrej-karpathy-openai-cofounder-ai-agents-coding-state-of-psychosis-openclaw/), No Priors podcast, March 2026
 
